@@ -1,7 +1,7 @@
-# Kotlin Learning Project
+# Kotlin Workshop Project
 
 ## Description
-This repository is dedicated to learning and experimenting with Kotlin. It contains sample code, exercises, and notes to help understand Kotlin programming concepts.
+This repository is dedicated to learning and experimenting with Kotlin. It contains sample code, exercises to help understand Kotlin programming concepts.
 
 ## Installation
 Clone the repository to your local machine:

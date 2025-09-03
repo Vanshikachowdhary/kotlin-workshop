@@ -177,3 +177,5 @@ gradle-app.setting
 
 # MacOS files
 .DS_Store
+
+.mvn
